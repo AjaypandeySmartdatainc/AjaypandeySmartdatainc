@@ -98,5 +98,5 @@ Experienced in collaborating directly with clients and cross-functional teams—
 
 ## 📫 Connect With Me
 
-* 💼 **LinkedIn:** in.linkedin.com/in/ajay-pandey-2a3297174
+* 💼 **LinkedIn:** https://in.linkedin.com/in/ajay-pandey-2a3297174
 * 📧 **Email:** ajaypandey@smartdatainc.net
